@@ -1,5 +1,10 @@
 # AragónCraft
 
+
+![Logo](./LogoAragonCraft_mini.png)
+
+
+
 Este repositorio contiene un ejercicio desarrollado en Java con fines didácticos, propuesto para poner en práctica los conceptos revisados en la clase de Programación Orientada a Objetos. 
 La idea general consiste en simular, de manera simplificada, una parte del diseño del juego Minecraft, tomando como punto de partida la modelación de bloques.
 
